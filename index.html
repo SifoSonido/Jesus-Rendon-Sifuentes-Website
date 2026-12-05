@@ -112,6 +112,26 @@
       border-bottom: 2px solid #FFB36B;
     }
 
+    .util-btn-red {
+      background-color: #CC181E;
+      color: #FFFDF8;
+      font-weight: bold;
+      border-top: 2px solid #FF6B70;
+      border-left: 2px solid #FF6B70;
+      border-right: 2px solid #7A0C10;
+      border-bottom: 2px solid #7A0C10;
+    }
+    .util-btn-red:hover {
+      background-color: #A81217;
+      color: #FFFDF8;
+    }
+    .util-btn-red:active {
+      border-top: 2px solid #7A0C10;
+      border-left: 2px solid #7A0C10;
+      border-right: 2px solid #FF6B70;
+      border-bottom: 2px solid #FF6B70;
+    }
+
     .hyper-nav {
       background-color: #F3ECDC;
       border-bottom: 1px solid #C7BCA7;
@@ -267,31 +287,6 @@
 
     .tree-stage-wrap.show-all-labels .orange-hotspot:hover {
       z-index: 15;
-    }
-
-    .orange-hotspot.side-left .orange-tag {
-      right: calc(100% + 8px);
-      text-align: right;
-    }
-
-    .orange-hotspot.side-right .orange-tag {
-      left: calc(100% + 8px);
-      text-align: left;
-    }
-
-    .orange-tag .tag-file {
-      font-family: "Courier New", Courier, monospace;
-      font-size: 10.5px;
-      font-weight: normal;
-      color: #8A4105;
-      text-decoration: none;
-      display: block;
-    }
-
-    .orange-hotspot:hover .orange-tag,
-    .orange-hotspot:focus-visible .orange-tag,
-    .tree-stage-wrap.show-all-labels .orange-tag {
-      opacity: 1;
     }
 
     .orange-hotspot.side-left:hover .orange-tag,
@@ -608,6 +603,394 @@
       border-bottom: 2px solid #8B9455;
     }
 
+    /* Classic Winamp 2.91 Studio Deck Styling */
+    .winamp-deck {
+      background: linear-gradient(180deg, #3A3D45 0%, #26282E 100%);
+      border-top: 2px solid #6E7380;
+      border-left: 2px solid #6E7380;
+      border-right: 2px solid #121316;
+      border-bottom: 2px solid #121316;
+      padding: 4px;
+      color: #D8DCE6;
+      font-family: "Courier New", Courier, monospace;
+      user-select: none;
+    }
+    .winamp-titlebar {
+      background: linear-gradient(90deg, #1E2846 0%, #3E538C 50%, #1E2846 100%);
+      border-top: 1px solid #6B84C7;
+      border-left: 1px solid #6B84C7;
+      border-right: 1px solid #0E1324;
+      border-bottom: 1px solid #0E1324;
+      padding: 2px 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: bold;
+      letter-spacing: 0.8px;
+      color: #FFFDF8;
+      margin-bottom: 5px;
+    }
+    .winamp-title-bars {
+      flex: 1;
+      height: 6px;
+      margin: 0 8px;
+      background: repeating-linear-gradient(
+        180deg,
+        #E87A1E 0px,
+        #E87A1E 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      opacity: 0.85;
+    }
+    .winamp-main-grid {
+      display: flex;
+      gap: 6px;
+      align-items: stretch;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .winamp-lcd-box {
+      background-color: #060906;
+      border-top: 2px solid #111215;
+      border-left: 2px solid #111215;
+      border-right: 2px solid #595E6B;
+      border-bottom: 2px solid #595E6B;
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-width: 158px;
+    }
+    .winamp-lcd-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .winamp-play-glyph {
+      color: #39FF14;
+      font-size: 12px;
+      font-weight: bold;
+      text-shadow: 0 0 6px rgba(57, 255, 20, 0.75);
+    }
+    .winamp-lcd-clock {
+      font-size: 21px;
+      font-weight: bold;
+      color: #39FF14;
+      letter-spacing: 1.5px;
+      text-shadow: 0 0 8px rgba(57, 255, 20, 0.65);
+      line-height: 1;
+    }
+    .winamp-vis-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 28px;
+      margin-top: 6px;
+      padding-top: 2px;
+      border-top: 1px solid #142414;
+    }
+    .winamp-vis-bar {
+      flex: 1;
+      height: 15%;
+      background: linear-gradient(180deg, #FF3B1F 0%, #FFB82E 45%, #39FF14 100%);
+      transition: height 0.08s linear;
+    }
+    .winamp-info-panel {
+      flex: 1;
+      min-width: 240px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5px;
+    }
+    .winamp-marquee-screen {
+      background-color: #060906;
+      border-top: 2px solid #111215;
+      border-left: 2px solid #111215;
+      border-right: 2px solid #595E6B;
+      border-bottom: 2px solid #595E6B;
+      padding: 4px 8px;
+      color: #39FF14;
+      font-size: 12px;
+      font-weight: bold;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-shadow: 0 0 6px rgba(57, 255, 20, 0.55);
+    }
+    .winamp-specs-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .winamp-badge {
+      background-color: #060906;
+      border: 1px solid #4D525E;
+      color: #39FF14;
+      font-size: 10px;
+      font-weight: bold;
+      padding: 1px 5px;
+    }
+    .winamp-badge-dim {
+      color: #465446;
+    }
+    .winamp-sliders-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .winamp-slider-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10px;
+      color: #B9C0D0;
+    }
+    .winamp-seek-track {
+      background-color: #16181C;
+      border-top: 2px solid #0E0F12;
+      border-left: 2px solid #0E0F12;
+      border-right: 2px solid #595E6B;
+      border-bottom: 2px solid #595E6B;
+      padding: 3px 6px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .winamp-transport-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .winamp-btn-cluster {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .winamp-btn {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11.5px;
+      font-weight: bold;
+      color: #16181C;
+      background: linear-gradient(180deg, #D5DAE3 0%, #9DA4B2 100%);
+      border-top: 2px solid #F4F6FA;
+      border-left: 2px solid #F4F6FA;
+      border-right: 2px solid #454954;
+      border-bottom: 2px solid #454954;
+      padding: 3px 8px;
+      min-width: 32px;
+      text-align: center;
+    }
+    .winamp-btn:active,
+    .winamp-btn.is-active {
+      background: linear-gradient(180deg, #9DA4B2 0%, #B8BFC9 100%);
+      border-top: 2px solid #454954;
+      border-left: 2px solid #454954;
+      border-right: 2px solid #F4F6FA;
+      border-bottom: 2px solid #F4F6FA;
+      color: #000000;
+    }
+    .winamp-playlist-shell {
+      background-color: #080C08;
+      border-top: 2px solid #121316;
+      border-left: 2px solid #121316;
+      border-right: 2px solid #595E6B;
+      border-bottom: 2px solid #595E6B;
+      padding: 6px;
+      margin-top: 4px;
+    }
+    .winamp-playlist-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12.5px;
+      color: #2BE414;
+    }
+    .winamp-playlist-table th {
+      text-align: left;
+      padding: 4px 6px;
+      border-bottom: 1px solid #234223;
+      color: #E87A1E;
+      font-size: 11px;
+    }
+    .winamp-playlist-table td {
+      padding: 5px 6px;
+      border-bottom: 1px dotted #193019;
+      vertical-align: middle;
+    }
+    .winamp-playlist-table tr:hover {
+      background-color: #112411;
+    }
+    .winamp-playlist-table tr.wa-active-row {
+      background-color: #1B3B82;
+      color: #FFFFFF;
+    }
+    .winamp-playlist-table tr.wa-active-row td {
+      color: #FFFFFF;
+    }
+
+    /* DVD Screensaver Bouncing Folders Stage (Audio Electronics) */
+    @keyframes pcbCurrentFlow {
+      0% {
+        background-position: 200% 0;
+      }
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    @keyframes pcbTraceSignal {
+      0% {
+        background-position: 100% 0;
+        opacity: 0.55;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        background-position: -100% 0;
+        opacity: 0.55;
+      }
+    }
+
+    .pcb-current-banner {
+      position: relative;
+      z-index: 2;
+      padding: 14px 18px 12px 18px;
+      border-bottom: 1px dashed rgba(212, 155, 53, 0.45);
+      background: linear-gradient(180deg, rgba(11, 29, 17, 0.72) 0%, rgba(16, 42, 25, 0.25) 100%);
+      pointer-events: none;
+    }
+
+    .pcb-current-text {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13.5px;
+      font-weight: bold;
+      line-height: 1.5;
+      letter-spacing: 0.4px;
+      color: #D9F2D0;
+      background: linear-gradient(
+        90deg,
+        #9BC792 0%,
+        #A8D69E 32%,
+        #FFD56B 46%,
+        #FFFDF5 50%,
+        #FF9F38 54%,
+        #A8D69E 68%,
+        #9BC792 100%
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 12px rgba(255, 195, 77, 0.22);
+      animation: pcbCurrentFlow 4.2s linear infinite;
+    }
+
+    .pcb-trace-bus {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .pcb-via-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #0D1F13 32%, #E0AC46 38%, #9C6916 100%);
+      box-shadow: 0 0 6px rgba(255, 195, 77, 0.65);
+      flex-shrink: 0;
+    }
+
+    .pcb-trace-wire {
+      flex: 1;
+      height: 3px;
+      border-radius: 2px;
+      background: linear-gradient(
+        90deg,
+        #2D7A46 0%,
+        #3B9E5B 35%,
+        #FFD56B 48%,
+        #FFFFFF 50%,
+        #E87A1E 52%,
+        #3B9E5B 65%,
+        #2D7A46 100%
+      );
+      background-size: 200% 100%;
+      box-shadow: 0 0 8px rgba(255, 185, 65, 0.45);
+      animation: pcbTraceSignal 2.6s linear infinite;
+    }
+
+    .dvd-folder-stage {
+      position: relative;
+      width: 100%;
+      height: 460px;
+      background-color: #16331F;
+      background-image:
+        radial-gradient(circle at 50% 50%, rgba(36, 86, 52, 0.25) 0%, rgba(12, 32, 19, 0.88) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Crect width='220' height='220' fill='%23173A23'/%3E%3C!-- Fiberglass weave grid --%3E%3Cpath d='M0 20H220M0 40H220M0 60H220M0 80H220M0 100H220M0 120H220M0 140H220M0 160H220M0 180H220M0 200H220M20 0V220M40 0V220M60 0V220M80 0V220M100 0V220M120 0V220M140 0V220M160 0V220M180 0V220M200 0V220' stroke='%231D472B' stroke-width='0.6'/%3E%3C!-- Vintage Copper PCB Traces (45-degree routing) --%3E%3Cg fill='none' stroke='%23296B3E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 30 H45 L75 60 H135 L165 30 H220'/%3E%3Cpath d='M0 95 H30 L55 120 V165 L80 190 H145 L175 160 H220'/%3E%3Cpath d='M25 0 V42 L55 72 H105 L130 97 V145 L105 170 H45 L20 195 V220'/%3E%3Cpath d='M110 0 V35 L140 65 H185 L205 85 V135 L180 160'/%3E%3Cpath d='M165 220 V185 L195 155 V105 L165 75'/%3E%3Cpath d='M0 150 H28 L48 130 H95 L120 105'/%3E%3C/g%3E%3C!-- Silkscreen Component Outlines & Designators --%3E%3Cg fill='none' stroke='%23A8C89E' stroke-opacity='0.35' stroke-width='1'%3E%3Crect x='62' y='112' width='26' height='12' rx='2'/%3E%3Crect x='142' y='44' width='24' height='11' rx='2'/%3E%3Ccircle cx='155' cy='125' r='11'/%3E%3Cline x1='150' y1='125' x2='160' y2='125'/%3E%3Cline x1='155' y1='120' x2='155' y2='130'/%3E%3C/g%3E%3Ctext x='64' y='109' fill='%23B8D8AE' fill-opacity='0.42' font-family='Courier New, monospace' font-size='7'%3ER14 47K%3C/text%3E%3Ctext x='142' y='41' fill='%23B8D8AE' fill-opacity='0.42' font-family='Courier New, monospace' font-size='7'%3EC8 0.047uF%3C/text%3E%3Ctext x='144' y='144' fill='%23B8D8AE' fill-opacity='0.42' font-family='Courier New, monospace' font-size='7'%3EV1-PIN3%3C/text%3E%3C!-- Gold-Plated Through-Hole Vias & Solder Pads --%3E%3Cg%3E%3Ccircle cx='45' cy='30' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='45' cy='30' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='135' cy='60' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='135' cy='60' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='165' cy='30' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='165' cy='30' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='30' cy='95' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='30' cy='95' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='55' cy='165' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='55' cy='165' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='145' cy='190' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='145' cy='190' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='105' cy='72' r='5' fill='%23E0AC46' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='105' cy='72' r='1.9' fill='%230D1F13'/%3E%3Ccircle cx='130' cy='145' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='130' cy='145' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='185' cy='65' r='5' fill='%23E0AC46' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='185' cy='65' r='1.9' fill='%230D1F13'/%3E%3Ccircle cx='205' cy='135' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='205' cy='135' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='165' cy='185' r='5.5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='165' cy='185' r='2.1' fill='%230D1F13'/%3E%3Ccircle cx='95' cy='130' r='5' fill='%23E0AC46' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='95' cy='130' r='1.9' fill='%230D1F13'/%3E%3Ccircle cx='120' cy='105' r='5' fill='%23E0AC46' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='120' cy='105' r='1.9' fill='%230D1F13'/%3E%3Ccircle cx='20' cy='195' r='5' fill='%23D49B35' stroke='%238C5E14' stroke-width='1'/%3E%3Ccircle cx='20' cy='195' r='1.9' fill='%230D1F13'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 100% 100%, 220px 220px;
+      overflow: hidden;
+      border-top: 1px solid #888888;
+      user-select: none;
+    }
+    .dvd-folder-item {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 14px;
+      background-color: #FAF5EA;
+      border: 2px solid #E87A1E;
+      box-shadow: 3px 3px 0px #000000, 0 0 14px rgba(232, 122, 30, 0.35);
+      text-decoration: none !important;
+      white-space: nowrap;
+      width: max-content;
+      max-width: none;
+      will-change: transform;
+      transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+      z-index: 4;
+    }
+    .dvd-folder-item:hover,
+    .dvd-folder-item:focus-visible {
+      background-color: #FFFDF8;
+      border-color: #FFB36B;
+      box-shadow: 4px 4px 0px #000000, 0 0 22px rgba(255, 175, 65, 0.85);
+      z-index: 20;
+      outline: none;
+    }
+    .dvd-folder-label {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12.5px;
+      font-weight: bold;
+      color: #1F1D18;
+      white-space: nowrap;
+      overflow: visible;
+      text-overflow: clip;
+      letter-spacing: 0.2px;
+    }
+    .dvd-folder-sub {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10px;
+      color: #8A4105;
+      white-space: nowrap;
+    }
+
     @media screen and (max-width: 620px) {
       .doc-body {
         padding: 14px 14px;
@@ -681,47 +1064,17 @@
 
             <a href="#about"
                class="orange-hotspot side-left"
-               style="top: 22.5%; left: 39.5%;"
-               aria-label="About and Profile"
-               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/about.html — Acerca de y Perfil (Jesús Rendón-Sifuentes)' : 'http://www.discosrendon.com/about.html — About & Profile (Jesus Rendon-Sifuentes)')"
+               style="top: 33.2%; left: 40.6%;"
+               aria-label="About"
+               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/about.html — Acerca de, Experiencia, Educación y Habilidades' : 'http://www.discosrendon.com/about.html — About, Experience, Education & Skills')"
                onmouseleave="resetTreeStatus()"
                onclick="navigateTo('about'); return false;">
-              <span class="orange-tag" data-en="About & Profile" data-es="Acerca de y Perfil">About &amp; Profile</span>
-            </a>
-
-            <a href="#experience"
-               class="orange-hotspot side-right"
-               style="top: 22.5%; left: 58.2%;"
-               aria-label="Professional Experience"
-               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/experience.html — Experiencia en Sonido en Vivo, Estudio y AV' : 'http://www.discosrendon.com/experience.html — Live Sound, Studio & AV Work Experience')"
-               onmouseleave="resetTreeStatus()"
-               onclick="navigateTo('experience'); return false;">
-              <span class="orange-tag" data-en="Experience" data-es="Experiencia">Experience</span>
-            </a>
-
-            <a href="#education"
-               class="orange-hotspot side-left"
-               style="top: 34.5%; left: 40.8%;"
-               aria-label="Education and Coursework"
-               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/education.html — Berklee College of Music y Formación Académica' : 'http://www.discosrendon.com/education.html — Berklee College of Music & Coursework')"
-               onmouseleave="resetTreeStatus()"
-               onclick="navigateTo('education'); return false;">
-              <span class="orange-tag" data-en="Education" data-es="Educación">Education</span>
-            </a>
-
-            <a href="#skills"
-               class="orange-hotspot side-right"
-               style="top: 32.5%; left: 60.1%;"
-               aria-label="Technical Skills and Gear"
-               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/skills.html — Consolas, DAWs, Audio Espacial y Electrónica' : 'http://www.discosrendon.com/skills.html — Consoles, DAWs, Spatial Audio & Electronics')"
-               onmouseleave="resetTreeStatus()"
-               onclick="navigateTo('skills'); return false;">
-              <span class="orange-tag" data-en="Technical Skills" data-es="Habilidades Técnicas">Technical Skills</span>
+              <span class="orange-tag" data-en="About" data-es="Acerca de">About</span>
             </a>
 
             <a href="#portfolio"
-               class="orange-hotspot side-left"
-               style="top: 44.8%; left: 33.2%;"
+               class="orange-hotspot side-right"
+               style="top: 32.2%; left: 60.1%;"
                aria-label="Portfolio"
                onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/portfolio.html — Portafolio de Electrónica de Audio y Producción Musical' : 'http://www.discosrendon.com/portfolio.html — Audio Electronics & Music Production Portfolio')"
                onmouseleave="resetTreeStatus()"
@@ -729,9 +1082,19 @@
               <span class="orange-tag" data-en="Portfolio" data-es="Portafolio">Portfolio</span>
             </a>
 
+            <a href="#discography"
+               class="orange-hotspot side-left"
+               style="top: 44.5%; left: 32.8%;"
+               aria-label="Discography"
+               onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/discography.html — Discografía, Créditos y Lanzamientos' : 'http://www.discosrendon.com/discography.html — Discography, Credits & Releases')"
+               onmouseleave="resetTreeStatus()"
+               onclick="navigateTo('discography'); return false;">
+              <span class="orange-tag" data-en="Discography" data-es="Discografía">Discography</span>
+            </a>
+
             <a href="#contact"
                class="orange-hotspot side-right"
-               style="top: 44.6%; left: 63.5%;"
+               style="top: 44.2%; left: 63.6%;"
                aria-label="Contact and Inquiries"
                onmouseenter="setTreeStatus(currentLang === 'es' ? 'http://www.discosrendon.com/contact.html — Contacto Directo y Contrataciones de Estudio' : 'http://www.discosrendon.com/contact.html — Direct Contact & Studio Booking')"
                onmouseleave="resetTreeStatus()"
@@ -743,10 +1106,6 @@
       </section>
 
       <section id="view-about" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="About & Profile" data-es="Acerca de y Perfil">About &amp; Profile</span>
-        </div>
-
         <h2 class="page-heading" data-en="About & Profile" data-es="Acerca de y Perfil">About &amp; Profile</h2>
 
         <div class="visual-asset" style="max-width: 240px; margin: 14px auto 10px auto; text-align: center;">
@@ -772,17 +1131,11 @@
         <p data-en="Rooted in the vibrant cross-border musical traditions of <b>South Texas (Rio Grande Valley)</b> and shaped by intensive studio and live performance environments across <b>Boston, Massachusetts</b> and <b>New York City</b>, Jesus founded <b>Discos Rendon</b> in honor of classic independent record labels and the orange groves of South Texas. His bilingual English/Spanish background and appreciation for warm analog timbre guide every live show, recording session, and custom hardware build." data-es="Arraigado en las vibrantes tradiciones musicales fronterizas del <b>Sur de Texas (Valle del Río Grande)</b> y formado en entornos intensivos de estudio y presentaciones en vivo en <b>Boston, Massachusetts</b> y la <b>Ciudad de Nueva York</b>, Jesús fundó <b>Discos Rendon</b> en honor a los sellos discográficos independientes clásicos y a los naranjales del Sur de Texas. Su formación bilingüe en inglés y español y su aprecio por el timbre analógico cálido guían cada espectáculo en vivo, sesión de grabación y diseño de hardware personalizado.">
           Rooted in the vibrant cross-border musical traditions of <b>South Texas (Rio Grande Valley)</b> and shaped by intensive studio and live performance environments across <b>Boston, Massachusetts</b> and <b>New York City</b>, Jesus founded <b>Discos Rendon</b> in honor of classic independent record labels and the orange groves of South Texas. His bilingual English/Spanish background and appreciation for warm analog timbre guide every live show, recording session, and custom hardware build.
         </p>
-      </section>
 
-      <section id="view-experience" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience</span>
-        </div>
+        <hr class="classic-hr">
 
-        <h2 class="page-heading" data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience</h2>
-        <div class="site-subtitle" data-en="Live Sound Engineering, Studio Production, Theatrical Audio, Podcast & AV Systems" data-es="Ingeniería de Sonido en Vivo, Producción de Estudio, Audio Teatral, Podcast y Sistemas AV">Live Sound Engineering, Studio Production, Theatrical Audio, Podcast &amp; AV Systems</div>
-
-        <div style="margin-top: 12px;">
+        <h3 class="section-sub" data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience</h3>
+        <div style="margin-top: 10px;">
           <div class="role-entry">
             <div class="role-title" data-en="Live Sound Engineer — Caf Shows" data-es="Ingeniero de Sonido en Vivo — Caf Shows">Live Sound Engineer &mdash; Caf Shows</div>
             <div class="role-org">Berklee College of Music</div>
@@ -850,17 +1203,11 @@
             </ul>
           </div>
         </div>
-      </section>
 
-      <section id="view-education" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="Education & Coursework" data-es="Educación y Cursos">Education &amp; Coursework</span>
-        </div>
+        <hr class="classic-hr">
 
-        <h2 class="page-heading" data-en="Education & Coursework" data-es="Educación y Cursos">Education &amp; Coursework</h2>
-        <div class="site-subtitle" data-en="Academic Training in Independent Recording, Production, Acoustics & Electronics" data-es="Formación Académica en Grabación Independiente, Producción, Acústica y Electrónica">Academic Training in Independent Recording, Production, Acoustics &amp; Electronics</div>
-
-        <table class="spec-table" style="margin-top: 12px;">
+        <h3 class="section-sub" data-en="Education & Coursework" data-es="Educación y Cursos">Education &amp; Coursework</h3>
+        <table class="spec-table" style="margin-top: 10px;">
           <tr>
             <th width="28%" data-en="Institution" data-es="Institución">Institution</th>
             <td data-en="<b>Berklee College of Music</b> — Boston, MA (Sept. 2023 – May 2027)" data-es="<b>Berklee College of Music</b> — Boston, MA (Sept. 2023 – Mayo 2027)"><b>Berklee College of Music</b> &mdash; Boston, MA (Sept. 2023 &ndash; May 2027)</td>
@@ -930,17 +1277,11 @@
             <tr><td class="mono"><b>MTI-304</b></td><td data-en="Live Sound & Stage Craft" data-es="Sonido en Vivo y Técnica Escénica">Live Sound &amp; Stage Craft</td></tr>
           </tbody>
         </table>
-      </section>
 
-      <section id="view-skills" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="Technical Skills & Gear" data-es="Habilidades Técnicas y Equipo">Technical Skills &amp; Gear</span>
-        </div>
+        <hr class="classic-hr">
 
-        <h2 class="page-heading" data-en="Technical Skills & Gear" data-es="Habilidades Técnicas y Equipo">Technical Skills &amp; Gear</h2>
-        <div class="site-subtitle" data-en="DAWs, Consoles, Spatial Audio, Live Sound & AV Systems, and Audio Electronics" data-es="DAWs, Consolas, Audio Espacial, Sonido en Vivo y Sistemas AV, y Electrónica de Audio">DAWs, Consoles, Spatial Audio, Live Sound &amp; AV Systems, and Audio Electronics</div>
-
-        <table class="spec-table" style="margin-top: 12px;">
+        <h3 class="section-sub" data-en="Technical Skills & Gear" data-es="Habilidades Técnicas y Equipo">Technical Skills &amp; Gear</h3>
+        <table class="spec-table" style="margin-top: 10px;">
           <thead>
             <tr>
               <th width="30%" data-en="Category" data-es="Categoría">Category</th>
@@ -973,99 +1314,215 @@
       </section>
 
       <section id="view-portfolio" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="Portfolio" data-es="Portafolio">Portfolio</span>
-        </div>
-
         <h2 class="page-heading" data-en="Portfolio" data-es="Portafolio">Portfolio</h2>
-        <div class="site-subtitle" data-en="Audio Electronics, Studio Recording, Mixing, Mastering & Live Production" data-es="Electrónica de Audio, Grabación en Estudio, Mezcla, Masterización y Producción en Vivo">Audio Electronics, Studio Recording, Mixing, Mastering &amp; Live Production</div>
+        <div class="site-subtitle" data-en="Audio Electronics, Studio Recording, Mixing, Mastering &amp; Photography" data-es="Electrónica de Audio, Grabación en Estudio, Mezcla, Masterización y Fotografía">Audio Electronics, Studio Recording, Mixing, Mastering &amp; Photography</div>
 
-        <div class="hyper-nav" style="border: 1px solid #C7BCA7; margin-top: 12px; text-align: left; padding: 6px 10px;" role="tablist" aria-label="Portfolio Subtabs">
-          <span class="mono" style="font-size: 11.5px; color: #4B5128; font-weight: bold;" data-en="SUBTABS:" data-es="PESTAÑAS:">SUBTABS:</span>
-          <a href="#portfolio" id="ptab-all" class="current-page" onclick="selectPortfolioTab('all'); return false;" data-en="All Work" data-es="Todo">All Work</a> |
-          <a href="#portfolio" id="ptab-studio" onclick="selectPortfolioTab('studio'); return false;" data-en="Studio & Mixing" data-es="Estudio y Mezcla">Studio &amp; Mixing</a> |
-          <a href="#portfolio" id="ptab-electronics" onclick="selectPortfolioTab('electronics'); return false;" data-en="Audio Electronics" data-es="Electrónica de Audio">Audio Electronics</a> |
-          <a href="#portfolio" id="ptab-live" onclick="selectPortfolioTab('live'); return false;" data-en="Live Sound & AV" data-es="Sonido en Vivo y AV">Live Sound &amp; AV</a> |
-          <a href="#portfolio" id="ptab-post" onclick="selectPortfolioTab('post'); return false;" data-en="Podcast & Post" data-es="Podcast y Post">Podcast &amp; Post</a> |
+        <div class="hyper-nav" style="border: 1px solid #C7BCA7; margin-top: 12px; padding: 8px 16px; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px 24px;" role="tablist" aria-label="Portfolio Subtabs">
+          <a href="#portfolio" id="ptab-studio" class="current-page" onclick="selectPortfolioTab('studio'); return false;" data-en="Recordings | Mixes | Masters" data-es="Grabaciones | Mezclas | Masterizaciones">Recordings | Mixes | Masters</a>
+          <span aria-hidden="true">|</span>
+          <a href="#portfolio" id="ptab-electronics" onclick="selectPortfolioTab('electronics'); return false;" data-en="Audio Electronics" data-es="Electrónica de Audio">Audio Electronics</a>
+          <span aria-hidden="true">|</span>
+          <a href="#portfolio" id="ptab-post" onclick="selectPortfolioTab('post'); return false;" data-en="Post-Production" data-es="Postproducción">Post-Production</a>
+          <span aria-hidden="true">|</span>
           <a href="#portfolio" id="ptab-photography" onclick="selectPortfolioTab('photography'); return false;" data-en="Photography" data-es="Fotografía">Photography</a>
         </div>
 
-        <table class="spec-table" style="margin-top: 10px;">
-          <tr id="portfolioArchiveRow">
-            <th width="28%" data-en="Portfolio Archive" data-es="Archivo de Portafolio">Portfolio Archive</th>
-            <td>
-              <a href="https://drive.google.com/drive/folders/1NbRwqC0EJVMUTe_d0MzDDaWpVv-XEKUC?usp=sharing" target="_blank" rel="noopener noreferrer"><b data-en="Audio Electronics & Music Production Portfolio (Google Drive)" data-es="Portafolio de Electrónica de Audio y Producción Musical (Google Drive)">Audio Electronics &amp; Music Production Portfolio (Google Drive)</b></a>
-            </td>
-          </tr>
-          <tr>
-            <th data-en="Formats & Media" data-es="Formatos y Medios">Formats &amp; Media</th>
-            <td id="portfolioFormatsCell">Multitrack Sessions, Stereo &amp; Dolby Atmos Mixes, Hardware Builds, Schematics &amp; Live Recordings</td>
-          </tr>
-        </table>
+        <!-- RECORDINGS | MIXES | MASTERS STUDIO DECK (Visible only in Recordings | Mixes | Masters subtab) -->
+        <div id="studioAudioDeck" class="photo-slide-box" style="display: block;">
+          <div class="winamp-deck">
+            <!-- Winamp Title Bar -->
+            <div class="winamp-titlebar">
+              <span>DISCOS RENDON // WINAMP 2.91 STUDIO</span>
+              <span class="winamp-title-bars" aria-hidden="true"></span>
+              <span id="stFilterStatusBadge">ALL REELS</span>
+            </div>
 
-        <table id="portfolioDisciplinesTable" class="spec-table">
-          <thead>
-            <tr>
-              <th width="30%" data-en="Discipline" data-es="Disciplina">Discipline</th>
-              <th width="70%" data-en="Featured Engineering & Production Work" data-es="Trabajo Destacado de Ingeniería y Producción">Featured Engineering &amp; Production Work</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr data-ptab="studio">
-              <td><b data-en="Studio Recording & Mixing" data-es="Grabación y Mezcla en Estudio">Studio Recording &amp; Mixing</b></td>
-              <td data-en="Tracking, analog tape biasing, hybrid outboard mixing, and stereo/spatial mastering across independent artist releases and studio sessions." data-es="Grabación multipista, ajuste de cinta analógica, mezcla híbrida con equipo outboard y masterización estéreo/espacial en lanzamientos de artistas independientes y sesiones de estudio.">Tracking, analog tape biasing, hybrid outboard mixing, and stereo/spatial mastering across independent artist releases and studio sessions.</td>
-            </tr>
-            <tr data-ptab="electronics">
-              <td><b data-en="Audio Electronics & Acoustics" data-es="Electrónica de Audio y Acústica">Audio Electronics &amp; Acoustics</b></td>
-              <td data-en="Custom audio circuit builds, amplifier/loudspeaker design coursework, schematic troubleshooting, and studio equipment maintenance." data-es="Construcción de circuitos de audio personalizados, proyectos de diseño de amplificadores y altavoces, diagnóstico de esquemas y mantenimiento de equipos de estudio.">Custom audio circuit builds, amplifier/loudspeaker design coursework, schematic troubleshooting, and studio equipment maintenance.</td>
-            </tr>
-            <tr data-ptab="live">
-              <td><b data-en="Live Sound & Theatrical AV" data-es="Sonido en Vivo y AV Teatral">Live Sound &amp; Theatrical AV</b></td>
-              <td data-en="FOH and monitor mixes, stage plots, I/O patch lists, lighting cue sheets, and multi-channel live concert captures." data-es="Mezclas de sala (FOH) y monitores, stage plots, listas de parcheo E/S, hojas de cues de iluminación y grabaciones multicanal de conciertos en vivo.">FOH and monitor mixes, stage plots, I/O patch lists, lighting cue sheets, and multi-channel live concert captures.</td>
-            </tr>
-            <tr data-ptab="post">
-              <td><b data-en="Podcast & Post-Production" data-es="Podcast y Postproducción">Podcast &amp; Post-Production</b></td>
-              <td data-en="Broadcast dialogue editing, sound design, loudness mastering, and archival delivery for weekly series." data-es="Edición de diálogos para transmisión, diseño sonoro, masterización de sonoridad y entrega de archivo para series semanales.">Broadcast dialogue editing, sound design, loudness mastering, and archival delivery for weekly series.</td>
-            </tr>
-          </tbody>
-        </table>
+            <!-- Main LCD + Spectrum + Marquee Info -->
+            <div class="winamp-main-grid">
+              <!-- Left LCD Clock & 16-Band Spectrum Analyzer -->
+              <div class="winamp-lcd-box">
+                <div class="winamp-lcd-top">
+                  <span id="stPlayGlyph" class="winamp-play-glyph">&#9632;</span>
+                  <span id="stTimeReadout" class="winamp-lcd-clock">00:00</span>
+                </div>
+                <div id="winampVisBars" class="winamp-vis-bars" aria-hidden="true">
+                  <div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div>
+                  <div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div>
+                  <div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div>
+                  <div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div><div class="winamp-vis-bar"></div>
+                </div>
+              </div>
+
+              <!-- Right Track Marquee, Bitrate/Sample Rate Badges & Volume/Pan -->
+              <div class="winamp-info-panel">
+                <div id="stNowPlayingTitle" class="winamp-marquee-screen">1. Analog 2-Inch Tape Ensemble Session (03:42)</div>
+                <div id="stNowPlayingSpecs" style="font-size: 11px; color: #B9C0D0; padding: 0 2px;">Studer A827 2" Tape &bull; Neve Preamp Chain &bull; The Record Co.</div>
+
+                <div class="winamp-specs-row">
+                  <div style="display: flex; gap: 4px; align-items: center;">
+                    <span id="stBitrateBadge" class="winamp-badge">24-BIT</span>
+                    <span id="stSampleBadge" class="winamp-badge">96 KHZ</span>
+                    <span id="stFormatBadge" class="winamp-badge">STEREO</span>
+                  </div>
+                  <div class="winamp-sliders-row">
+                    <label class="winamp-slider-group">
+                      <span>VOL</span>
+                      <input type="range" id="stVolumeSlider" min="0" max="100" value="88" oninput="setStudioVolume(this.value)" style="width: 68px; accent-color: #E87A1E;">
+                    </label>
+                    <label class="winamp-slider-group">
+                      <span>BAL</span>
+                      <input type="range" id="stBalanceSlider" min="-100" max="100" value="0" oninput="setStudioBalance(this.value)" style="width: 52px; accent-color: #39FF14;">
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Position Scrubber -->
+            <div class="winamp-seek-track">
+              <span style="font-size: 10px; color: #8D95A5;">POS</span>
+              <input type="range" id="stSeekSlider" min="0" max="100" value="0" oninput="seekStudioAudio(this.value)" style="flex: 1; accent-color: #E87A1E; cursor: pointer;">
+              <span id="stDurationBadge" style="font-size: 10.5px; color: #39FF14;">03:42</span>
+            </div>
+
+            <!-- Classic Winamp Transport Buttons + Category Filters -->
+            <div class="winamp-transport-row">
+              <div class="winamp-btn-cluster">
+                <button type="button" class="winamp-btn" title="Previous Track" onclick="stepStudioTrack(-1)">|&lt;</button>
+                <button type="button" id="stPlayBtn" class="winamp-btn" title="Play" onclick="startStudioPlayback()">|&gt;</button>
+                <button type="button" id="stPauseBtn" class="winamp-btn" title="Pause" onclick="pauseStudioPlayback()">||</button>
+                <button type="button" class="winamp-btn" title="Stop" onclick="stopStudioPlayback()">&#9632;</button>
+                <button type="button" class="winamp-btn" title="Next Track" onclick="stepStudioTrack(1)">&gt;|</button>
+                <button type="button" class="winamp-btn" title="Eject / Load Audio File" onclick="document.getElementById('studioAudioUploadInput').click()">&#9167;</button>
+              </div>
+
+              <div class="winamp-btn-cluster" style="flex-wrap: wrap;">
+                <button type="button" id="stFilter-all" class="winamp-btn is-active" onclick="filterStudioTracks('all')" data-en="ALL" data-es="TODO">ALL</button>
+                <button type="button" id="stFilter-recording" class="winamp-btn" onclick="filterStudioTracks('recording')" data-en="REC" data-es="GRAB">REC</button>
+                <button type="button" id="stFilter-mix" class="winamp-btn" onclick="filterStudioTracks('mix')" data-en="MIX" data-es="MEZCLA">MIX</button>
+                <button type="button" id="stFilter-master" class="winamp-btn" onclick="filterStudioTracks('master')" data-en="MSTR" data-es="MÁSTER">MSTR</button>
+              </div>
+            </div>
+
+            <audio id="studioHtmlAudio" preload="metadata" style="display: none;"></audio>
+            <input type="file" id="studioAudioUploadInput" accept="audio/*" multiple style="display: none;" onchange="handleStudioAudioUpload(event)">
+
+            <!-- Winamp Playlist Editor Window -->
+            <div class="winamp-playlist-shell">
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #2A3D2A; padding-bottom: 4px; margin-bottom: 4px; font-size: 10.5px; color: #A6B0C2;">
+                <span>WINAMP PLAYLIST // DISCOS RENDON REEL CATALOG</span>
+                <span id="stTrackCountLabel" style="color: #39FF14;">3 TRACKS</span>
+              </div>
+              <table class="winamp-playlist-table">
+                <thead>
+                  <tr>
+                    <th width="7%">#</th>
+                    <th width="39%" data-en="Session / Track" data-es="Sesión / Pista">Session / Track</th>
+                    <th width="16%" data-en="Role" data-es="Rol">Role</th>
+                    <th width="28%" data-en="Chain / Studio" data-es="Cadena / Estudio">Chain / Studio</th>
+                    <th width="10%" style="text-align: right;" data-en="Time" data-es="Dur.">Time</th>
+                  </tr>
+                </thead>
+                <tbody id="studioTrackTableBody">
+                  <!-- Populated by renderStudioTrackTable() -->
+                </tbody>
+              </table>
+              <div style="margin-top: 6px; padding-top: 4px; border-top: 1px solid #1E331E; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 10.5px; color: #8B96A8;">
+                <span data-en="Click [ &#9167; ] Eject to load WAV/MP3/AIFF files directly into the Winamp playlist." data-es="Haz clic en [ &#9167; ] Eject para cargar archivos WAV/MP3/AIFF directamente.">Click [ &#9167; ] Eject to load WAV/MP3/AIFF files directly into the Winamp playlist.</span>
+                <span id="stPanReadout" style="color: #E87A1E;">BAL: CENTER</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
         <!-- 1994 IBM PHOTOGRAPHY PICTURE SLIDE DECK (Visible only in Photography subtab) -->
         <div id="photographySlideDeck" class="photo-slide-box">
-          <div class="photo-slide-header">
-            <span class="mono" style="font-size: 12.5px; font-weight: bold; color: #2C3116;">
-              <span data-en="PHOTOGRAPHY PICTURE SLIDE ARCHIVE" data-es="ARCHIVO DE DIAPOSITIVAS FOTOGRÁFICAS">PHOTOGRAPHY PICTURE SLIDE ARCHIVE</span>
-            </span>
-            <div style="display: flex; gap: 5px; flex-wrap: wrap;">
-              <button type="button" class="util-btn" onclick="stepPhotoSlide(-1)" data-en="[ &lt; Prev ]" data-es="[ &lt; Anterior ]">[ &lt; Prev ]</button>
-              <button type="button" class="util-btn" onclick="stepPhotoSlide(1)" data-en="[ Next &gt; ]" data-es="[ Siguiente &gt; ]">[ Next &gt; ]</button>
-              <button type="button" class="util-btn" onclick="randomizePhotoSlides()" data-en="[ Shuffle ]" data-es="[ Aleatorio ]">[ Shuffle ]</button>
-              <button type="button" id="removePhotoSlideBtn" class="util-btn" onclick="removeCurrentPhotoSlide()" style="display: none;" data-en="[ Remove Slide ]" data-es="[ Eliminar Diapositiva ]">[ Remove Slide ]</button>
-            </div>
-          </div>
-
           <div class="photo-slide-stage">
             <img id="photoSlideImg" src="" alt="Photography Slide" class="hi-res-img" onerror="handlePhotoSlideImgError(this)">
             <div id="photoSlideLocation" class="mono" style="font-size: 11.5px; color: #E7DEC9; margin-top: 8px; letter-spacing: 0.4px;"></div>
+            <div id="photoSlideMeta" class="mono" style="font-size: 11px; color: #B8B09E; margin-top: 3px; letter-spacing: 0.3px;"></div>
+            <div id="photoSlideDesc" class="mono" style="font-size: 10.5px; color: #8A8374; margin-top: 4px; letter-spacing: 0.2px;"></div>
           </div>
 
-          <div class="photo-slide-caption">
-            <div id="photoSlideTitle" style="font-size: 16.5px; font-weight: bold; color: #2C3116;"></div>
-            <div id="photoSlideMeta" class="mono" style="font-size: 12px; color: #8A4105; margin-top: 2px;"></div>
-            <div id="photoSlideDesc" style="font-size: 14px; color: #1F1D18; margin-top: 4px;"></div>
-          </div>
           <div class="photo-slide-strip" style="justify-content: space-between;">
             <button type="button" class="util-btn" onclick="stepPhotoSlide(-1)" aria-label="Previous Photograph" data-en="[ &larr; Previous ]" data-es="[ &larr; Anterior ]">[ &larr; Previous ]</button>
             <button type="button" class="util-btn" onclick="stepPhotoSlide(1)" aria-label="Next Photograph" data-en="[ Next &rarr; ]" data-es="[ Siguiente &rarr; ]">[ Next &rarr; ]</button>
           </div>
         </div>
+
+        <!-- AUDIO ELECTRONICS GOOGLE DRIVE FOLDER VIEW (Visible only in Audio Electronics subtab) -->
+        <div id="electronicsSlideDeck" class="photo-slide-box" style="display: none;">
+          <div id="dvdFolderStage" class="dvd-folder-stage" aria-label="Bouncing Audio Electronics Project Folders">
+            <div class="pcb-current-banner">
+              <div class="pcb-current-text" data-en="The photos in the folders are examples of my work as an electrical engineer. These are projects I have built for my own endeavors or at the engineering lab at Berklee College of Music." data-es="Las fotos en las carpetas son ejemplos de mi trabajo como ingeniero eléctrico. Estos son proyectos que he construido para mis propios emprendimientos o en el laboratorio de ingeniería de Berklee College of Music.">The photos in the folders are examples of my work as an electrical engineer. These are projects I have built for my own endeavors or at the engineering lab at Berklee College of Music.</div>
+              <div class="pcb-trace-bus" aria-hidden="true">
+                <span class="pcb-via-dot"></span>
+                <span class="pcb-trace-wire"></span>
+                <span class="pcb-via-dot"></span>
+              </div>
+            </div>
+            <div id="dvdFolderArena" style="position: relative; width: 100%; height: calc(100% - 88px);">
+              <!-- Bouncing folder nodes injected by initDvdFolders() -->
+            </div>
+          </div>
+
+          <div id="elecDriveEmbedWrap" style="display: none; background-color: #FFFFFF;">
+            <iframe
+              src="https://drive.google.com/embeddedfolderview?id=1aBRmPGnsH0tPj5JICjSjda8CeH41FMzO#grid"
+              title="Audio Electronics Google Drive Photos"
+              style="width: 100%; height: 480px; border: none; display: block;">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- PODCAST & POST-PRODUCTION VIDEO VIEWER (Visible only in Podcast & Post subtab) -->
+        <div id="podcastPostVideoDeck" class="photo-slide-box" style="display: none;">
+          <div class="photo-slide-header">
+            <span class="mono" style="font-size: 12.5px; font-weight: bold; color: #2C3116;">
+              <span data-en="PODCAST &amp; POST-PRODUCTION FEATURE" data-es="DESTACADO DE PODCAST Y POSTPRODUCCIÓN">PODCAST &amp; POST-PRODUCTION FEATURE</span>
+            </span>
+            <a href="https://youtu.be/1CNZmyasKqs?si=yax6wG3A4l_bCZra" target="_blank" rel="noopener noreferrer" class="util-btn util-btn-red" style="text-decoration: none; color: #FFFDF8;" data-en="[ Open on YouTube ]" data-es="[ Abrir en YouTube ]">[ Open on YouTube ]</a>
+          </div>
+          <div style="background-color: transparent; padding: 0; border-bottom: 1px solid #888888; line-height: 0;">
+            <a href="https://youtu.be/1CNZmyasKqs?si=yax6wG3A4l_bCZra" target="_blank" rel="noopener noreferrer" title="Watch on YouTube" style="display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0; border: none; background-color: transparent; overflow: hidden; text-decoration: none;">
+              <img
+                src="https://i.ytimg.com/vi/1CNZmyasKqs/maxresdefault.jpg"
+                onload="if(this.naturalWidth <= 120){this.src='https://i.ytimg.com/vi/1CNZmyasKqs/sddefault.jpg';this.style.transform='scale(1.34)';}"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://i.ytimg.com/vi/1CNZmyasKqs/hqdefault.jpg';this.style.transform='scale(1.34)';}"
+                alt="Nucleate Podcast Post-Production Thumbnail"
+                style="width: 100%; height: 100%; object-fit: cover; display: block; border: none;">
+            </a>
+          </div>
+          <div class="photo-slide-caption">
+            <div style="font-size: 14px; color: #1F1D18;" data-en="This is an example of my post-production audio engineering internship work for the Nucleate podcast where I edited, mixed, and mastered this entire video's audio content." data-es="Este es un ejemplo de mi trabajo de pasantía en ingeniería de audio de postproducción para el podcast de Nucleate, donde edité, mezclé y mastericé todo el contenido de audio de este video.">This is an example of my post-production audio engineering internship work for the Nucleate podcast where I edited, mixed, and mastered this entire video's audio content.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-discography" class="subpage-view">
+        <h2 class="page-heading" data-en="Discography" data-es="Discografía">Discography</h2>
+
+        <div id="discographyArtistsList" style="display: flex; flex-direction: column; gap: 14px; margin-top: 14px;">
+          <!-- 1. I've Been Sleeping -->
+          <div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px; display:block;" src="https://open.spotify.com/embed/album/1q0uJC5NfdfpEpDfHveY45?utm_source=generator&si=c2095ad60a774eb6" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+          <!-- 2. Catharsis -->
+          <div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px; display:block;" src="https://open.spotify.com/embed/album/2eFUlExOIbnggR5KxHqxA4?utm_source=generator&si=7532ab61e9804257" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+          <!-- 3. Jaros 2 -->
+          <div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px; display:block;" src="https://open.spotify.com/embed/album/42QLFWbkMqnfIju8HLfuwD?utm_source=generator&si=8bbb2ae104e242e7" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+          <!-- 4. Plastic Navy Blue Pearls -->
+          <div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px; display:block;" src="https://open.spotify.com/embed/album/7dUZr4pnD2qa8pBozVTcAa?utm_source=generator&si=ccc5c584477043c0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+        </div>
       </section>
 
       <section id="view-contact" class="subpage-view">
-        <div class="breadcrumb">
-          <a href="#home" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> &gt; <span data-en="Contact & Inquiries" data-es="Contacto y Consultas">Contact &amp; Inquiries</span>
-        </div>
-
         <h2 class="page-heading" data-en="Contact & Inquiries" data-es="Contacto y Consultas">Contact &amp; Inquiries</h2>
         <div class="site-subtitle" data-en="Bookings, Live Sound Engineering, Mixing, Mastering & AV Consultation" data-es="Contrataciones, Ingeniería de Sonido en Vivo, Mezcla, Masterización y Consultoría AV">Bookings, Live Sound Engineering, Mixing, Mastering &amp; AV Consultation</div>
 
@@ -1151,11 +1608,9 @@
         <hr class="classic-hr">
         <nav class="hyper-nav" style="border: 1px solid #C7BCA7;" aria-label="Footer Directory Navigation">
           [ <a href="#home" id="bot-nav-home" class="current-page" onclick="navigateTo('home'); return false;" data-en="Home" data-es="Inicio">Home</a> |
-          <a href="#about" id="bot-nav-about" onclick="navigateTo('about'); return false;" data-en="About" data-es="Acerca de">About</a> |
-          <a href="#experience" id="bot-nav-experience" onclick="navigateTo('experience'); return false;" data-en="Experience" data-es="Experiencia">Experience</a> |
-          <a href="#education" id="bot-nav-education" onclick="navigateTo('education'); return false;" data-en="Education" data-es="Educación">Education</a> |
-          <a href="#skills" id="bot-nav-skills" onclick="navigateTo('skills'); return false;" data-en="Technical Skills" data-es="Habilidades Técnicas">Technical Skills</a> |
+          <a href="#discography" id="bot-nav-discography" onclick="navigateTo('discography'); return false;" data-en="Discography" data-es="Discografía">Discography</a> |
           <a href="#portfolio" id="bot-nav-portfolio" onclick="navigateTo('portfolio'); return false;" data-en="Portfolio" data-es="Portafolio">Portfolio</a> |
+          <a href="#about" id="bot-nav-about" onclick="navigateTo('about'); return false;" data-en="About" data-es="Acerca de">About</a> |
           <a href="#contact" id="bot-nav-contact" onclick="navigateTo('contact'); return false;" data-en="Contact" data-es="Contacto">Contact</a> ]
         </nav>
       </div>
@@ -1170,7 +1625,7 @@
 
   <script>
     let currentLang = 'en';
-    let currentPortfolioTab = 'all';
+    let currentPortfolioTab = 'studio';
 
     const PAGE_MAP = {
       home: {
@@ -1183,25 +1638,15 @@
         titleEn: 'About & Profile — Discos Rendon',
         titleEs: 'Acerca de y Perfil — Discos Rendon'
       },
-      experience: {
-        filename: 'experience.html',
-        titleEn: 'Professional Experience — Discos Rendon',
-        titleEs: 'Experiencia Profesional — Discos Rendon'
-      },
-      education: {
-        filename: 'education.html',
-        titleEn: 'Education & Coursework — Discos Rendon',
-        titleEs: 'Educación y Cursos — Discos Rendon'
-      },
-      skills: {
-        filename: 'skills.html',
-        titleEn: 'Technical Skills & Gear — Discos Rendon',
-        titleEs: 'Habilidades Técnicas y Equipo — Discos Rendon'
-      },
       portfolio: {
         filename: 'portfolio.html',
         titleEn: 'Portfolio — Discos Rendon',
         titleEs: 'Portafolio — Discos Rendon'
+      },
+      discography: {
+        filename: 'discography.html',
+        titleEn: 'Discography — Discos Rendon',
+        titleEs: 'Discografía — Discos Rendon'
       },
       contact: {
         filename: 'contact.html',
@@ -1331,43 +1776,15 @@
     }
 
     function selectPortfolioTab(tabKey) {
-      currentPortfolioTab = tabKey || 'all';
-      const formatsMapEn = {
-        all: 'Multitrack Sessions, Stereo & Dolby Atmos Mixes, Hardware Builds, Schematics, Live Recordings & Photography',
-        studio: 'Multitrack DAW Sessions, Analog Tape Captures, Stereo & Dolby Atmos Mixes / Masters',
-        electronics: 'Circuit Schematics, Custom Hardware Builds, Amplifier & Loudspeaker Design Logs',
-        live: 'FOH / Monitor Mix Captures, Stage Plots, I/O Patch Lists & Live Concert Recordings',
-        post: 'Broadcast Dialogue Edits, Sound Design Stems & Loudness-Normalized Masters',
-        photography: '35mm Film and DSLR'
-      };
-      const formatsMapEs = {
-        all: 'Sesiones Multipista, Mezclas Estéreo y Dolby Atmos, Diseños de Hardware, Esquemas, Grabaciones en Vivo y Fotografía',
-        studio: 'Sesiones DAW Multipista, Capturas en Cinta Analógica, Mezclas y Masterizaciones Estéreo y Dolby Atmos',
-        electronics: 'Esquemas de Circuitos, Diseños de Hardware Personalizados y Registros de Diseño de Amplificadores y Altavoces',
-        live: 'Capturas de Mezcla FOH / Monitores, Stage Plots, Listas de Parcheo E/S y Grabaciones de Conciertos en Vivo',
-        post: 'Ediciones de Diálogo para Transmisión, Stems de Diseño Sonoro y Masterizaciones Normalizadas',
-        photography: 'Película 35mm y DSLR'
-      };
-      const formatsMap = currentLang === 'es' ? formatsMapEs : formatsMapEn;
-      ['all', 'studio', 'electronics', 'live', 'post', 'photography'].forEach((key) => {
+      currentPortfolioTab = (tabKey && tabKey !== 'all') ? tabKey : 'studio';
+      ['studio', 'electronics', 'post', 'photography'].forEach((key) => {
         const tabEl = document.getElementById('ptab-' + key);
         if (tabEl) tabEl.classList.toggle('current-page', key === currentPortfolioTab);
       });
-      const archiveRow = document.getElementById('portfolioArchiveRow');
-      if (archiveRow) {
-        archiveRow.style.display = (currentPortfolioTab === 'photography') ? 'none' : '';
-      }
-      const disciplinesTable = document.getElementById('portfolioDisciplinesTable');
-      if (disciplinesTable) {
-        disciplinesTable.style.display = (currentPortfolioTab === 'photography') ? 'none' : '';
-      }
-      const rows = document.querySelectorAll('#view-portfolio tbody tr[data-ptab]');
-      rows.forEach((row) => {
-        row.style.display = (currentPortfolioTab === 'all' || row.dataset.ptab === currentPortfolioTab) ? '' : 'none';
-      });
-      const formatsCell = document.getElementById('portfolioFormatsCell');
-      if (formatsCell && formatsMap[currentPortfolioTab]) {
-        formatsCell.textContent = formatsMap[currentPortfolioTab];
+
+      const studioDeck = document.getElementById('studioAudioDeck');
+      if (studioDeck) {
+        studioDeck.style.display = (currentPortfolioTab === 'studio') ? 'block' : 'none';
       }
 
       const photoDeck = document.getElementById('photographySlideDeck');
@@ -1377,6 +1794,408 @@
           randomizePhotoSlides();
         }
       }
+
+      const elecDeck = document.getElementById('electronicsSlideDeck');
+      if (elecDeck) {
+        elecDeck.style.display = (currentPortfolioTab === 'electronics') ? 'block' : 'none';
+        if (currentPortfolioTab === 'electronics') {
+          startDvdFolders();
+        } else {
+          stopDvdFolders();
+        }
+      }
+
+      const podcastVideoDeck = document.getElementById('podcastPostVideoDeck');
+      if (podcastVideoDeck) {
+        podcastVideoDeck.style.display = (currentPortfolioTab === 'post') ? 'block' : 'none';
+      }
+    }
+
+    /**
+     * RECORDINGS | MIXES | MASTERS STUDIO DECK LOGIC
+     */
+    const STUDIO_TRACKS = [
+      {
+        id: 'st-1',
+        category: 'recording',
+        titleEn: 'Analog 2-Inch Tape Ensemble Session',
+        titleEs: 'Sesión de Ensamble en Cinta Analógica de 2 Pulgadas',
+        roleEn: 'Recording & Tracking Engineer',
+        roleEs: 'Ingeniero de Grabación y Tracking',
+        specsEn: 'Studer A827 2" Tape • Neve Preamp Chain • The Record Co.',
+        specsEs: 'Cinta Studer A827 2" • Preamplificadores Neve • The Record Co.',
+        format: '24-BIT / 96KHZ',
+        audioUrl: '',
+        durationLabel: '03:42'
+      },
+      {
+        id: 'st-2',
+        category: 'mix',
+        titleEn: 'Hybrid SSL Console & Outboard Mix',
+        titleEs: 'Mezcla Híbrida en Consola SSL y Outboard Analógico',
+        roleEn: 'Mix Engineer (Stereo & Atmos)',
+        roleEs: 'Ingeniero de Mezcla (Estéreo y Atmos)',
+        specsEn: 'SSL 4000G+ / Avid S6 • Bricasti M7 & Tube Bus Compression',
+        specsEs: 'SSL 4000G+ / Avid S6 • Bricasti M7 y Compresión de Bus a Bulbos',
+        format: 'DOLBY ATMOS / STEREO',
+        audioUrl: '',
+        durationLabel: '04:15'
+      },
+      {
+        id: 'st-3',
+        category: 'master',
+        titleEn: 'Independent Release — Final Delivery Master',
+        titleEs: 'Lanzamiento Independiente — Máster Final de Entrega',
+        roleEn: 'Mastering Engineer',
+        roleEs: 'Ingeniero de Masterización',
+        specsEn: 'Calibrated Critical Listening • -14 LUFS Streaming & DDP Master',
+        specsEs: 'Escucha Crítica Calibrada • Máster -14 LUFS Streaming y DDP',
+        format: 'MASTER DDP / WAV',
+        audioUrl: '',
+        durationLabel: '03:58'
+      }
+    ];
+
+    let currentStudioFilter = 'all';
+    let activeStudioTrackId = STUDIO_TRACKS[0].id;
+    let studioToneTimer = null;
+    let studioVisTimer = null;
+    let studioSimSeconds = 0;
+    let isStudioPlaying = false;
+    let studioAudioCtx = null;
+    let studioAnalyser = null;
+    let studioPanner = null;
+    let studioSourceConnected = false;
+
+    function formatTimeSec(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const mins = String(Math.floor(s / 60)).padStart(2, '0');
+      const secs = String(s % 60).padStart(2, '0');
+      return mins + ':' + secs;
+    }
+
+    function ensureWebAudioGraph() {
+      const audioEl = document.getElementById('studioHtmlAudio');
+      if (!audioEl || studioSourceConnected) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        studioAudioCtx = new AudioCtx();
+        const srcNode = studioAudioCtx.createMediaElementSource(audioEl);
+        studioAnalyser = studioAudioCtx.createAnalyser();
+        studioAnalyser.fftSize = 64;
+        if (studioAudioCtx.createStereoPanner) {
+          studioPanner = studioAudioCtx.createStereoPanner();
+          srcNode.connect(studioPanner);
+          studioPanner.connect(studioAnalyser);
+        } else {
+          srcNode.connect(studioAnalyser);
+        }
+        studioAnalyser.connect(studioAudioCtx.destination);
+        studioSourceConnected = true;
+      } catch (e) {}
+    }
+
+    function startWinampVisualizer() {
+      stopWinampVisualizer();
+      const barsContainer = document.getElementById('winampVisBars');
+      if (!barsContainer) return;
+      const bars = Array.from(barsContainer.children);
+      const dataArray = studioAnalyser ? new Uint8Array(studioAnalyser.frequencyBinCount) : null;
+
+      studioVisTimer = setInterval(() => {
+        if (!isStudioPlaying) return;
+        if (studioAnalyser && dataArray && studioSourceConnected) {
+          studioAnalyser.getByteFrequencyData(dataArray);
+          bars.forEach((bar, i) => {
+            const val = dataArray[i % dataArray.length] || 0;
+            const pct = Math.max(10, Math.min(100, Math.round((val / 255) * 100)));
+            bar.style.height = pct + '%';
+          });
+        } else {
+          bars.forEach((bar, i) => {
+            const base = Math.max(12, 85 - i * 4);
+            const jitter = Math.floor(Math.random() * base);
+            bar.style.height = Math.max(10, jitter) + '%';
+          });
+        }
+      }, 85);
+    }
+
+    function stopWinampVisualizer() {
+      if (studioVisTimer) {
+        clearInterval(studioVisTimer);
+        studioVisTimer = null;
+      }
+      const barsContainer = document.getElementById('winampVisBars');
+      if (barsContainer) {
+        Array.from(barsContainer.children).forEach((bar) => {
+          bar.style.height = '12%';
+        });
+      }
+    }
+
+    function updateWinampTransportIndicators(state) {
+      const glyph = document.getElementById('stPlayGlyph');
+      const playBtn = document.getElementById('stPlayBtn');
+      const pauseBtn = document.getElementById('stPauseBtn');
+      if (playBtn) playBtn.classList.toggle('is-active', state === 'play');
+      if (pauseBtn) pauseBtn.classList.toggle('is-active', state === 'pause');
+      if (glyph) {
+        glyph.innerHTML = state === 'play' ? '&#9654;' : (state === 'pause' ? '&#10074;&#10074;' : '&#9632;');
+      }
+    }
+
+    function setStudioVolume(val) {
+      const audioEl = document.getElementById('studioHtmlAudio');
+      if (audioEl) {
+        audioEl.volume = Math.max(0, Math.min(1, Number(val) / 100));
+      }
+    }
+
+    function setStudioBalance(val) {
+      const num = Number(val) || 0;
+      if (studioPanner) {
+        studioPanner.pan.value = Math.max(-1, Math.min(1, num / 100));
+      }
+      const panReadout = document.getElementById('stPanReadout');
+      if (panReadout) {
+        if (num === 0) panReadout.textContent = 'BAL: CENTER';
+        else if (num < 0) panReadout.textContent = 'BAL: ' + Math.abs(num) + '% LEFT';
+        else panReadout.textContent = 'BAL: ' + num + '% RIGHT';
+      }
+    }
+
+    function filterStudioTracks(cat) {
+      currentStudioFilter = cat || 'all';
+      ['all', 'recording', 'mix', 'master'].forEach((key) => {
+        const btn = document.getElementById('stFilter-' + key);
+        if (btn) {
+          btn.classList.toggle('is-active', key === currentStudioFilter);
+        }
+      });
+      const statusBadge = document.getElementById('stFilterStatusBadge');
+      if (statusBadge) {
+        statusBadge.textContent =
+          currentStudioFilter === 'recording' ? 'RECORDINGS' :
+          currentStudioFilter === 'mix' ? 'MIXES' :
+          currentStudioFilter === 'master' ? 'MASTERS' : 'ALL REELS';
+      }
+      renderStudioTrackTable();
+    }
+
+    function renderStudioTrackTable() {
+      const tbody = document.getElementById('studioTrackTableBody');
+      const countLabel = document.getElementById('stTrackCountLabel');
+      if (!tbody) return;
+
+      const filtered = STUDIO_TRACKS.filter((t) => currentStudioFilter === 'all' || t.category === currentStudioFilter);
+      if (countLabel) {
+        countLabel.textContent = filtered.length + (currentLang === 'es' ? ' PISTAS' : ' TRACKS');
+      }
+
+      tbody.innerHTML = '';
+      filtered.forEach((track, idx) => {
+        const isCurrent = track.id === activeStudioTrackId;
+        const tr = document.createElement('tr');
+        tr.style.cursor = 'pointer';
+        if (isCurrent) {
+          tr.className = 'wa-active-row';
+        }
+        tr.onclick = () => selectStudioTrack(track.id, true);
+
+        const catLabel =
+          track.category === 'recording' ? (currentLang === 'es' ? 'GRAB' : 'REC') :
+          track.category === 'mix' ? (currentLang === 'es' ? 'MEZCLA' : 'MIX') :
+          (currentLang === 'es' ? 'MÁSTER' : 'MSTR');
+
+        const titleText = currentLang === 'es' ? track.titleEs : track.titleEn;
+        const specsText = currentLang === 'es' ? track.specsEs : track.specsEn;
+
+        tr.innerHTML =
+          '<td><b>' + String(idx + 1).padStart(2, '0') + '.</b></td>' +
+          '<td><b>' + titleText + '</b></td>' +
+          '<td>[' + catLabel + ']</td>' +
+          '<td style="font-size: 11.5px;">' + specsText + '</td>' +
+          '<td style="text-align: right;">' + track.durationLabel + '</td>';
+
+        tbody.appendChild(tr);
+      });
+    }
+
+    function stepStudioTrack(delta) {
+      const filtered = STUDIO_TRACKS.filter((t) => currentStudioFilter === 'all' || t.category === currentStudioFilter);
+      if (!filtered.length) return;
+      const curIdx = filtered.findIndex((t) => t.id === activeStudioTrackId);
+      const nextIdx = (curIdx + delta + filtered.length) % filtered.length;
+      selectStudioTrack(filtered[nextIdx].id, true);
+    }
+
+    function selectStudioTrack(trackId, autoPlay) {
+      const idx = STUDIO_TRACKS.findIndex((t) => t.id === trackId);
+      const track = idx >= 0 ? STUDIO_TRACKS[idx] : null;
+      if (!track) return;
+
+      stopStudioPlayback();
+      activeStudioTrackId = track.id;
+
+      const titleEl = document.getElementById('stNowPlayingTitle');
+      const specsEl = document.getElementById('stNowPlayingSpecs');
+      const badgeEl = document.getElementById('stFormatBadge');
+      const durBadgeEl = document.getElementById('stDurationBadge');
+      const timeEl = document.getElementById('stTimeReadout');
+      const audioEl = document.getElementById('studioHtmlAudio');
+
+      const displayTitle = currentLang === 'es' ? track.titleEs : track.titleEn;
+      if (titleEl) titleEl.textContent = (idx + 1) + '. ' + displayTitle + ' (' + track.durationLabel + ')';
+      if (specsEl) specsEl.textContent = currentLang === 'es' ? track.specsEs : track.specsEn;
+      if (badgeEl) badgeEl.textContent = track.format;
+      if (durBadgeEl) durBadgeEl.textContent = track.durationLabel;
+      if (timeEl) timeEl.textContent = '00:00';
+
+      if (audioEl) {
+        audioEl.src = track.audioUrl || '';
+      }
+
+      renderStudioTrackTable();
+      if (autoPlay) {
+        startStudioPlayback();
+      }
+    }
+
+    function startStudioPlayback() {
+      const track = STUDIO_TRACKS.find((t) => t.id === activeStudioTrackId) || STUDIO_TRACKS[0];
+      const audioEl = document.getElementById('studioHtmlAudio');
+      const seekEl = document.getElementById('stSeekSlider');
+      const timeEl = document.getElementById('stTimeReadout');
+      const durBadgeEl = document.getElementById('stDurationBadge');
+
+      if (track && track.audioUrl && audioEl) {
+        ensureWebAudioGraph();
+        if (studioAudioCtx && studioAudioCtx.state === 'suspended') {
+          studioAudioCtx.resume().catch(() => {});
+        }
+        audioEl.play().then(() => {
+          isStudioPlaying = true;
+          updateWinampTransportIndicators('play');
+          startWinampVisualizer();
+        }).catch(() => {});
+        audioEl.ontimeupdate = () => {
+          if (audioEl.duration && seekEl) {
+            seekEl.value = String((audioEl.currentTime / audioEl.duration) * 100);
+          }
+          if (timeEl) {
+            timeEl.textContent = formatTimeSec(audioEl.currentTime);
+          }
+          if (durBadgeEl && audioEl.duration) {
+            durBadgeEl.textContent = formatTimeSec(audioEl.duration);
+          }
+        };
+        audioEl.onended = () => stepStudioTrack(1);
+        return;
+      }
+
+      if (studioToneTimer) return;
+      isStudioPlaying = true;
+      updateWinampTransportIndicators('play');
+      startWinampVisualizer();
+      studioToneTimer = setInterval(() => {
+        studioSimSeconds += 1;
+        const maxSec = 222;
+        if (studioSimSeconds >= maxSec) {
+          stepStudioTrack(1);
+          return;
+        }
+        if (seekEl) seekEl.value = String((studioSimSeconds / maxSec) * 100);
+        if (timeEl) timeEl.textContent = formatTimeSec(studioSimSeconds);
+      }, 1000);
+    }
+
+    function pauseStudioPlayback() {
+      const audioEl = document.getElementById('studioHtmlAudio');
+      if (audioEl && !audioEl.paused) {
+        audioEl.pause();
+      }
+      if (studioToneTimer) {
+        clearInterval(studioToneTimer);
+        studioToneTimer = null;
+      }
+      isStudioPlaying = false;
+      stopWinampVisualizer();
+      updateWinampTransportIndicators('pause');
+    }
+
+    function toggleStudioPlayback() {
+      if (isStudioPlaying) {
+        pauseStudioPlayback();
+      } else {
+        startStudioPlayback();
+      }
+    }
+
+    function stopStudioPlayback() {
+      const audioEl = document.getElementById('studioHtmlAudio');
+      const seekEl = document.getElementById('stSeekSlider');
+      const timeEl = document.getElementById('stTimeReadout');
+
+      if (audioEl) {
+        audioEl.pause();
+        audioEl.currentTime = 0;
+      }
+      if (studioToneTimer) {
+        clearInterval(studioToneTimer);
+        studioToneTimer = null;
+      }
+      isStudioPlaying = false;
+      studioSimSeconds = 0;
+      stopWinampVisualizer();
+      updateWinampTransportIndicators('stop');
+      if (seekEl) seekEl.value = '0';
+      if (timeEl) timeEl.textContent = '00:00';
+    }
+
+    function seekStudioAudio(val) {
+      const audioEl = document.getElementById('studioHtmlAudio');
+      const track = STUDIO_TRACKS.find((t) => t.id === activeStudioTrackId) || STUDIO_TRACKS[0];
+      const pct = Number(val) / 100;
+      if (track && track.audioUrl && audioEl && audioEl.duration) {
+        audioEl.currentTime = pct * audioEl.duration;
+      } else {
+        studioSimSeconds = Math.floor(pct * 222);
+        const timeEl = document.getElementById('stTimeReadout');
+        if (timeEl) timeEl.textContent = formatTimeSec(studioSimSeconds);
+      }
+    }
+
+    function handleStudioAudioUpload(event) {
+      const files = Array.from((event.target && event.target.files) || []);
+      if (!files.length) return;
+
+      files.forEach((file, i) => {
+        const objectUrl = URL.createObjectURL(file);
+        const cleanName = file.name.replace(/\.[^/.]+$/, '').replace(/[_-]+/g, ' ');
+        const ext = (file.name.split('.').pop() || 'AUDIO').toUpperCase();
+        const newTrack = {
+          id: 'st-custom-' + Date.now() + '-' + i,
+          category: currentStudioFilter === 'all' ? 'mix' : currentStudioFilter,
+          titleEn: cleanName,
+          titleEs: cleanName,
+          roleEn: 'Loaded Studio Reel Audio',
+          roleEs: 'Audio de Estudio Cargado',
+          specsEn: 'Local Session File (' + ext + ') • Direct Winamp Audition',
+          specsEs: 'Archivo Local de Sesión (' + ext + ') • Audición Directa',
+          format: ext + ' STEREO',
+          audioUrl: objectUrl,
+          durationLabel: 'AUDIO'
+        };
+        STUDIO_TRACKS.unshift(newTrack);
+        if (i === 0) {
+          selectStudioTrack(newTrack.id, true);
+        }
+      });
+
+      renderStudioTrackTable();
+      event.target.value = '';
     }
 
     /**
@@ -1787,6 +2606,235 @@
       renderRoute(hashKey || 'home');
     });
 
+    /**
+     * DVD SCREENSAVER BOUNCING FOLDERS (Audio Electronics — Never Hits Exact Corners, Full Folder Names Visible)
+     */
+    const AUDIO_ELECTRONICS_FOLDERS = [
+      {
+        nameEn: 'Tape-Delay Pedal Build (School)',
+        nameEs: 'Tape-Delay Pedal Build (School)',
+        subEn: 'Berklee Engineering Labs • Google Drive',
+        subEs: 'Laboratorios de Ingeniería Berklee • Google Drive',
+        url: 'https://drive.google.com/drive/folders/1vtWFj4gU06nGG6z2RrDKavJ48SI-O4OZ?usp=drive_link'
+      },
+      {
+        nameEn: 'Speaker Monitors Build (School)',
+        nameEs: 'Speaker Monitors Build (School)',
+        subEn: 'Berklee Engineering Labs • Google Drive',
+        subEs: 'Laboratorios de Ingeniería Berklee • Google Drive',
+        url: 'https://drive.google.com/drive/folders/18tloTlL9L5R2QuMkklsZ__Aymet_GfHC?usp=drive_link'
+      },
+      {
+        nameEn: '5F1 Amplifier Build',
+        nameEs: '5F1 Amplifier Build',
+        subEn: 'Custom Tube Amplifier • Google Drive',
+        subEs: 'Amplificador de Bulbos • Google Drive',
+        url: 'https://drive.google.com/drive/folders/11UyLlDyJIcbyFlKajEXDn1US5x7b-rF3?usp=drive_link'
+      }
+    ];
+
+    const DVD_PALETTE = [
+      { border: '#E87A1E', tab: '#E87A1E', body: '#F7A24B', bg: '#FAF5EA' },
+      { border: '#4B5128', tab: '#4B5128', body: '#8B9455', bg: '#F7F6F0' },
+      { border: '#C95D0A', tab: '#C95D0A', body: '#F2933A', bg: '#FCF8EE' },
+      { border: '#2E6F95', tab: '#2E6F95', body: '#63A4C9', bg: '#F4F8FA' },
+      { border: '#8C3B2B', tab: '#8C3B2B', body: '#C96A55', bg: '#FAF4F2' }
+    ];
+
+    let dvdFolderNodes = [];
+    let dvdAnimFrameId = null;
+    let dvdLastTimestamp = 0;
+    let isStandardDriveGrid = false;
+
+    function buildFolderSvg(tabColor, bodyColor) {
+      return (
+        '<svg width="46" height="34" viewBox="0 0 46 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:block; flex-shrink:0;">' +
+          '<path d="M2 6 C2 4.3 3.3 3 5 3 L16 3 L19.5 7 L41 7 C42.7 7 44 8.3 44 10 L44 29 C44 30.7 42.7 32 41 32 L5 32 C3.3 32 2 30.7 2 29 Z" fill="' + tabColor + '" stroke="#1F1D18" stroke-width="1.5"/>' +
+          '<rect x="2" y="10" width="42" height="22" rx="2.5" fill="' + bodyColor + '" stroke="#1F1D18" stroke-width="1.5"/>' +
+          '<line x1="5" y1="13" x2="41" y2="13" stroke="rgba(255,255,255,0.55)" stroke-width="1.2"/>' +
+        '</svg>'
+      );
+    }
+
+    function initDvdFolders() {
+      const stage = document.getElementById('dvdFolderArena') || document.getElementById('dvdFolderStage');
+      if (!stage) return;
+      stage.innerHTML = '';
+      dvdFolderNodes = [];
+
+      const stageW = stage.clientWidth || 720;
+      const stageH = stage.clientHeight || 360;
+
+      AUDIO_ELECTRONICS_FOLDERS.forEach((folder, idx) => {
+        const pal = DVD_PALETTE[idx % DVD_PALETTE.length];
+        const el = document.createElement('a');
+        el.href = folder.url;
+        el.target = '_blank';
+        el.rel = 'noopener noreferrer';
+        el.className = 'dvd-folder-item';
+        el.style.borderColor = pal.border;
+        el.style.backgroundColor = pal.bg;
+        el.title = (currentLang === 'es' ? 'Abrir carpeta: ' : 'Open folder: ') + (currentLang === 'es' ? folder.nameEs : folder.nameEn);
+
+        const fullName = currentLang === 'es' ? folder.nameEs : folder.nameEn;
+        const subText = currentLang === 'es' ? folder.subEs : folder.subEn;
+
+        el.innerHTML =
+          buildFolderSvg(pal.tab, pal.body) +
+          '<span class="dvd-folder-label">' + fullName + '</span>' +
+          '<span class="dvd-folder-sub">' + subText + '</span>';
+
+        stage.appendChild(el);
+
+        const rectW = el.offsetWidth || 240;
+        const rectH = el.offsetHeight || 78;
+        const maxX = Math.max(12, stageW - rectW - 12);
+        const maxY = Math.max(12, stageH - rectH - 12);
+
+        // Irrational-ratio velocities + corner-deflection guard so folders tease near corners without ever hitting exact corners
+        const speedBase = 58 + (idx * 7);
+        const dirX = (idx % 2 === 0) ? 1 : -1;
+        const dirY = (idx % 3 === 0) ? -1 : 1;
+
+        const node = {
+          el: el,
+          x: Math.min(maxX, 24 + ((idx * 137) % Math.max(40, maxX - 24))),
+          y: Math.min(maxY, 24 + ((idx * 89) % Math.max(40, maxY - 24))),
+          vx: dirX * speedBase,
+          vy: dirY * (speedBase * 0.783),
+          colorIdx: idx % DVD_PALETTE.length,
+          paused: false
+        };
+
+        el.addEventListener('mouseenter', () => { node.paused = true; });
+        el.addEventListener('mouseleave', () => { node.paused = false; });
+        el.addEventListener('focus', () => { node.paused = true; });
+        el.addEventListener('blur', () => { node.paused = false; });
+
+        el.style.transform = 'translate3d(' + node.x.toFixed(1) + 'px, ' + node.y.toFixed(1) + 'px, 0)';
+        dvdFolderNodes.push(node);
+      });
+    }
+
+    function cycleDvdFolderColor(node) {
+      node.colorIdx = (node.colorIdx + 1) % DVD_PALETTE.length;
+      const pal = DVD_PALETTE[node.colorIdx];
+      node.el.style.borderColor = pal.border;
+      node.el.style.backgroundColor = pal.bg;
+      const svgEl = node.el.querySelector('svg');
+      if (svgEl) {
+        const pathEl = svgEl.querySelector('path');
+        const rectEl = svgEl.querySelector('rect');
+        if (pathEl) pathEl.setAttribute('fill', pal.tab);
+        if (rectEl) rectEl.setAttribute('fill', pal.body);
+      }
+    }
+
+    function stepDvdFolders(timestamp) {
+      const stage = document.getElementById('dvdFolderArena') || document.getElementById('dvdFolderStage');
+      if (!stage || isStandardDriveGrid || currentPortfolioTab !== 'electronics') {
+        dvdAnimFrameId = null;
+        return;
+      }
+
+      if (!dvdLastTimestamp) dvdLastTimestamp = timestamp;
+      const dt = Math.min(0.05, (timestamp - dvdLastTimestamp) / 1000);
+      dvdLastTimestamp = timestamp;
+
+      const stageW = stage.clientWidth;
+      const stageH = stage.clientHeight;
+      const cornerBuffer = 26; // Classic DVD tease: deflects just before hitting any exact corner!
+
+      dvdFolderNodes.forEach((node) => {
+        if (node.paused) return;
+
+        const w = node.el.offsetWidth;
+        const h = node.el.offsetHeight;
+        const maxX = Math.max(0, stageW - w);
+        const maxY = Math.max(0, stageH - h);
+
+        node.x += node.vx * dt;
+        node.y += node.vy * dt;
+
+        let bouncedX = false;
+        let bouncedY = false;
+
+        if (node.x <= 0) {
+          node.x = 0;
+          node.vx = Math.abs(node.vx);
+          bouncedX = true;
+        } else if (node.x >= maxX) {
+          node.x = maxX;
+          node.vx = -Math.abs(node.vx);
+          bouncedX = true;
+        }
+
+        if (node.y <= 0) {
+          node.y = 0;
+          node.vy = Math.abs(node.vy);
+          bouncedY = true;
+        } else if (node.y >= maxY) {
+          node.y = maxY;
+          node.vy = -Math.abs(node.vy);
+          bouncedY = true;
+        }
+
+        // Prevent simultaneous corner impact so it always misses the exact corner by a hair
+        if (bouncedX && (node.y < cornerBuffer || node.y > maxY - cornerBuffer)) {
+          node.y = node.y < cornerBuffer ? cornerBuffer : Math.max(0, maxY - cornerBuffer);
+        }
+        if (bouncedY && (node.x < cornerBuffer || node.x > maxX - cornerBuffer)) {
+          node.x = node.x < cornerBuffer ? cornerBuffer : Math.max(0, maxX - cornerBuffer);
+        }
+
+        if (bouncedX || bouncedY) {
+          cycleDvdFolderColor(node);
+        }
+
+        node.el.style.transform = 'translate3d(' + node.x.toFixed(1) + 'px, ' + node.y.toFixed(1) + 'px, 0)';
+      });
+
+      dvdAnimFrameId = requestAnimationFrame(stepDvdFolders);
+    }
+
+    function startDvdFolders() {
+      if (isStandardDriveGrid) return;
+      initDvdFolders();
+      stopDvdFolders();
+      dvdLastTimestamp = 0;
+      dvdAnimFrameId = requestAnimationFrame(stepDvdFolders);
+    }
+
+    function stopDvdFolders() {
+      if (dvdAnimFrameId) {
+        cancelAnimationFrame(dvdAnimFrameId);
+        dvdAnimFrameId = null;
+      }
+    }
+
+    function toggleElectronicsFolderMode() {
+      isStandardDriveGrid = !isStandardDriveGrid;
+      const dvdStage = document.getElementById('dvdFolderStage');
+      const embedWrap = document.getElementById('elecDriveEmbedWrap');
+      const toggleBtn = document.getElementById('toggleDvdGridBtn');
+
+      if (dvdStage) dvdStage.style.display = isStandardDriveGrid ? 'none' : 'block';
+      if (embedWrap) embedWrap.style.display = isStandardDriveGrid ? 'block' : 'none';
+      if (toggleBtn) {
+        if (isStandardDriveGrid) {
+          toggleBtn.textContent = currentLang === 'es' ? '[ Carpetas DVD Rebotando ]' : '[ Bouncing DVD Folders ]';
+        } else {
+          toggleBtn.textContent = currentLang === 'es' ? '[ Cuadrícula Drive Estándar ]' : '[ Standard Drive Grid ]';
+        }
+      }
+
+      if (isStandardDriveGrid) {
+        stopDvdFolders();
+      } else {
+        startDvdFolders();
+      }
+    }
+
     function handleImageFallback(imgEl, kind) {
       const candidates = kind === 'logo'
         ? [
@@ -1955,6 +3003,9 @@
       } catch (e) {}
       const initialHash = window.location.hash.replace('#', '').toLowerCase();
       renderRoute(initialHash || 'home');
+      renderStudioTrackTable();
+      selectStudioTrack(STUDIO_TRACKS[0].id, false);
+      selectPortfolioTab(currentPortfolioTab);
       renderPhotoSlide();
     });
   </script>
